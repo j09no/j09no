@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**j09no/j09no** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm George 👋
 
-Here are some ideas to get you started:
+### 🔍 Deep diver · 🤖 AI builder · 🎬 Shorts creator
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*I search the hidden corners of the web and build things with AI.*
+
+---
+
+**🧠 Currently building**
+- 🐺 **Beast** — my own AI agent
+- 🎬 **Brother Facts** — science & facts Shorts
+- 🎨 **Ricks Clips Mega** — merged animation style skill
+
+**🛠️ I work with**
+Python · JavaScript · Kaggle · AI Agents · Video Editing · Web Dorking
+
+**🌐 Find me**
+[YouTube](https://youtube.com) · [GitHub](https://github.com/j09no)
+
+---
+
+*"Search deeper. Build bolder."*
+
+</div>
