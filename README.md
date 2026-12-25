@@ -2,7 +2,7 @@
 
 # Hey, I'm George 👋
 
-### 🔍 Deep diver · 🤖 AI builder · 🎬 Shorts creator
+### 🔍 Deep diver · 🤖 AI builder · 🎨 Animation tools
 
 *I search the hidden corners of the web and build things with AI.*
 
@@ -10,7 +10,6 @@
 
 **🧠 Currently building**
 - 🐺 **Beast** — my own AI agent
-- 🎬 **Brother Facts** — science & facts Shorts
 - 🎨 **Ricks Clips Mega** — merged animation style skill
 
 **🛠️ I work with**
